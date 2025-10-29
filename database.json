@@ -1,0 +1,20 @@
+[
+  {
+    "username": "XenzyLonely",
+    "password": "XenzyLonely404",
+    "expiry": "2300-12-31",
+    "role": "admin"
+  },
+  {
+    "username": "adit", 
+    "password": "p",
+    "expiry": "2025-11-30",
+    "role": "user"
+  },
+  {
+    "username": "XenzyLonely",
+    "password": "XenzyLonely404", 
+    "expiry": "2300-01-01",
+    "role": "vip"
+  }
+]
